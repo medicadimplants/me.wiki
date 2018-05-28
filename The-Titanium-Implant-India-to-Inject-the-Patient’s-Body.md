@@ -1,0 +1,12 @@
+In the world is going on advanced technology to the all over fields. In the medical system is using for advanced technology and the equipment. This system using main purpose to the patient affects the pain for example in the accident to broken for bone so this condition doctor to precede the re conjunction. The implant equipment to be injects the body parts are shoulder implant, hip implant, cranio –Maxillofacial implant. 3D printed implant in this system to big help for doctors in the critical situations to be handled. The most popular [titanium implant india](http://medicadimplants.com/success-stories), because our country doctors are so experienced handled. To create the computer aided design and equipped with the latest 3D technologies so doctors can apply for the patients specific implants such as shoulder, and hip. 
+![Titanium implant india](http://medicadimplants.com/images/orthopedic-medicad.png)
+Shoulder Implant 
+ Some patient affect from shoulder for several bones are damaged and this condition to standard solution for replacement to use 3d printed in shoulder implant. Patients are deciding to choose which specific implant instruments and bone models are provided to support his surgery. 
+Hip Implant:
+The patients everybody life as a hip is important part especially for girls because hip is the most import part girls. Patients are affected for broken bones so this implant treatment should avoid for multiple surgeries. To check the CT scan allows the operation to be properly planned, right down to finding the best fixation points.
+Cranio- Maxillofacial Implant:
+To use the 3D technology to create the guides ensure our pre operative planning is effectively implemented. Doctors are so carefully surgery planning and accuracy to handle the cranio-Maxillofacial.
+Benefits of 3D printed Implant:
+It is important that 3D- printed medical devices are manufactured with all the necessary safety precautions. These guidelines will even have to be strengthened over the next few years.  And then our concern to be complex .Not to be fundamentally different from traditional medical implants to manufactures using the 3D printed Technology. And then customization of implants to the added value of3D printing, which allows for treatment of less frequent diseases. Our medicad concern is a meaningful application that creates value for the patient and healthcare systems around the world.
+
+
